@@ -1,0 +1,32 @@
+.socials {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.socials a {
+    display: flex;
+    align-items: center;
+}
+
+.socials img {
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    filter: brightness(0);
+}
+
+.socials img:hover {
+    opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+    .socials {
+        gap: 8px;
+    }
+
+    .socials img {
+        width: 20px;
+        height: 20px;
+    }
+}

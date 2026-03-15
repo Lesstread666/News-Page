@@ -1,0 +1,16 @@
+.newsImage {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.imageError {
+    font-size: 0.9rem;
+    color: #999;
+}
+@media (max-width: 768px) {
+    .newsImage {
+        height: 200px;
+    }
+}

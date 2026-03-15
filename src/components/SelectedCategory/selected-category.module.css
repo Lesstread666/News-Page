@@ -1,0 +1,87 @@
+.card {
+    margin: 48px auto;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 16px;
+    padding: 20px 0;
+
+    background-color: #000;
+    color: #fff;
+
+    width: calc(100% - 48px);
+    border-bottom: 2px solid whitesmoke;
+}
+
+.imageContainer {
+    margin: 12px 0 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.imageContainer img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    max-height: 520px;
+    object-fit: contain;
+    display: block;
+}
+
+.headline {
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.deck {
+    font-size: 1.8rem;
+    line-height: 1.5;
+    color: #ddd;
+}
+
+.story {
+    font-size: 1.5rem;
+    line-height: 1.6;
+}
+
+.category {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #bbb;
+}
+
+.backButton {
+    cursor: pointer;
+    width: 100px;
+    height: 50px;
+}
+
+@media (max-width: 768px) {
+
+    .card {
+        margin: 32px auto;
+        padding: 12px 0;
+        width: calc(100% - 24px);
+    }
+
+    .imageContainer img {
+        max-height: 260px;
+    }
+
+    .headline {
+        font-size: 1.5rem;
+    }
+
+    .deck {
+        font-size: 1.05rem;
+    }
+
+    .story {
+        font-size: 1rem;
+    }
+}

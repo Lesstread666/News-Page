@@ -1,0 +1,44 @@
+.categorySection {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.categoryHeading {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: black;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.cards>* {
+    flex: 1 1 300px;
+    min-width: 260px;
+}
+
+@media (max-width: 768px) {
+    .categorySection {
+        gap:10px;
+        margin-bottom: 20px;
+    }
+
+    .categoryHeading{
+        font-size:1.25rem;
+    }
+
+    .cards {
+        flex-direction: column;
+        gap:12px;
+    }
+
+    .card > * {
+        min-width: 100%;
+    }
+    
+}

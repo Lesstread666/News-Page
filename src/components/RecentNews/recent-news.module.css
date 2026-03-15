@@ -1,0 +1,52 @@
+.articleRecentNews {
+    display: flex;
+    flex-direction: column;
+    flex:1;
+    gap: 12px;
+    padding: 16px;
+    background-color: #000;
+    color: #fff;
+}
+
+.headline {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.deck {
+    font-size: 1.5rem;
+    line-height: 1.5;
+    color: #ddd;
+    text-decoration: underline;
+}
+
+.category {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #bbb;
+}
+.imageError {
+    font-size: 0.9rem;
+    color: #999;
+}
+
+@media (max-width: 768px) {
+    .articleRecentNews {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .headline {
+        font-size: 1.4rem;
+    }
+
+    .deck {
+        font-size: 1.05rem;
+    }
+
+    .category {
+        font-size: 0.7rem;
+    }
+}
